@@ -25,7 +25,7 @@ ninja.data = [{
           },
         },{id: "nav-research-themes",
           title: "research themes",
-          description: "A verification ledger mapping the full 51-work portfolio (50 published, 1 forthcoming) onto 9 controlled research domains, with the per-venue AJG / ABDC / Scopus / WoS / FNEGE / EconLit indexing for each work.",
+          description: "A verification ledger mapping the full 52-work portfolio (50 published, 2 forthcoming) onto 10 controlled research domains, with the per-venue AJG / ABDC / Scopus / WoS / FNEGE / EconLit indexing for each work.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/themes/";
@@ -190,6 +190,9 @@ ninja.data = [{
           description: "",
           section: "News",},{id: "news-new-paper-published-online-in-perspectives-on-global-development-and-technology-brill-advancing-international-political-economy-the-evolutionary-structural-triptych-and-the-global-competitiveness-web-with-charis-vlados-advance-article-scopus-q3-wos-if-0-4-doi",
           title: 'New paper published online in Perspectives on Global Development and Technology (Brill): Advancing...',
+          description: "",
+          section: "News",},{id: "news-new-paper-accepted-at-wmu-journal-of-maritime-affairs-springer-archetypes-for-evaluating-sustainability-in-container-shipping-ecosystems-forthcoming-scopus-q2-wos-if-2-4",
+          title: 'New paper accepted at WMU Journal of Maritime Affairs (Springer): Archetypes for Evaluating...',
           description: "",
           section: "News",},{
         id: 'social-cv',
