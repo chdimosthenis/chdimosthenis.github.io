@@ -119,7 +119,7 @@ ninja.data = [{
           section: "News",},{id: "news-appointed-associate-editor-of-frontiers-in-political-science-international-studies-section-scopus-q1-wos-if-1-9",
           title: 'Appointed Associate Editor of Frontiers in Political Science (International Studies section; Scopus Q1;...',
           description: "",
-          section: "News",},{id: "news-co-editing-a-frontiers-in-political-science-research-topic-world-war-iii-politics-perception-and-the-future-of-global-order-with-emer-prof-badar-a-iqbal-submissions-are-open-through-30-october-2026",
+          section: "News",},{id: "news-co-editing-a-frontiers-in-political-science-research-topic-world-war-iii-politics-perception-and-the-future-of-global-order-with-emer-prof-badar-a-iqbal-submissions-are-open-through-25-december-2026",
           title: 'Co-editing a Frontiers in Political Science Research Topic — World War III? Politics,...',
           description: "",
           section: "News",},{id: "news-new-paper-accepted-at-euromed-journal-of-business-exporter-species-as-heuristic-forms-a-typology-of-export-marketing-capabilities-in-a-peripheral-region-forthcoming-doi-10-1108-emjb-03-2026-0172",
