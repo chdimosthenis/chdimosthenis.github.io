@@ -7,4 +7,4 @@ related_posts: false
 
 Co-editing a _Frontiers in Political Science_ Research Topic — **World War III?
 Politics, Perception, and the Future of Global Order** — with Emer. Prof. Badar
-A. Iqbal. Submissions are open through **30 October 2026**.
+A. Iqbal. Submissions are open through **25 December 2026**.
