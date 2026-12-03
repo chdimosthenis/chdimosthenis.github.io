@@ -5,7 +5,9 @@ title: publications
 description: >
   Peer-reviewed journal articles, chapters in edited volumes, and selected
   conference proceedings. AJG / ABDC / Scopus / WoS rankings shown where
-  applicable. Last updated December 2025.
+  applicable. Last updated {updated}.
+updated_from:
+  - _bibliography/papers.bib
 nav: true
 nav_order: 2
 ---

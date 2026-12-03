@@ -71,6 +71,8 @@ jobs:
     steps:
       - name: Checkout 🛎️
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # _plugins/auto-updated.rb reads file dates from git history
       - name: Setup Ruby 💎
         uses: ruby/setup-ruby@v1
         with:
