@@ -194,6 +194,9 @@ ninja.data = [{
           section: "News",},{id: "news-new-paper-accepted-at-wmu-journal-of-maritime-affairs-springer-archetypes-for-evaluating-sustainability-in-container-shipping-ecosystems-forthcoming-scopus-q2-wos-if-2-4",
           title: 'New paper accepted at WMU Journal of Maritime Affairs (Springer): Archetypes for Evaluating...',
           description: "",
+          section: "News",},{id: "news-new-paper-published-in-the-proceedings-of-the-2nd-international-interdisciplinary-conference-of-phd-holders-in-the-public-sector-pasyd-vol-3-pp-446-472-innovation-and-development-in-local-terms-the-case-of-the-institutes-of-local-development-and-innovation-ildi-with-g-gkodosidis-and-ch-vlados-in-greek",
+          title: 'New paper published in the proceedings of the 2nd International Interdisciplinary Conference of...',
+          description: "",
           section: "News",},{
         id: 'social-cv',
         title: 'CV',
