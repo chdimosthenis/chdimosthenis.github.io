@@ -98,10 +98,10 @@ cv:
         location: Belgrade, Serbia
         start_date: 2026
         summary: >
-          Preparing the material and delivering in person the session "Business
+          Prepared the material and delivered in person the session "Business
           Strategy for Advanced Air Mobility (AAM) and Operational Adoption" at the
           project's main training event (Institute Mihajlo Pupin, Belgrade,
-          19 November 2026; scheduled). Project: "Enabling Autonomous Aerial Systems
+          19 November 2026). Project: "Enabling Autonomous Aerial Systems
           through Operational Methods and Technological Enhancements"
           ([EUSOME](https://eusome.eu), grant agreement 101187121, coordinated by the
           KIOS Research and Innovation Center of Excellence, University of Cyprus).
@@ -232,6 +232,12 @@ cv:
           *International Journal of Finance, Insurance and Risk Management*.
 
     Research Affiliations:
+      - label: COST Actions (European Cooperation in Science and Technology)
+        details: >
+          Working Group member (November 2026–Present) in three Actions:
+          [CA25168 *Embedding Sustainability Reporting and Assurance in Accounting and Auditing Education Across Europe* (EMBRACE)](https://www.cost.eu/actions/CA25168/), WG2 and WG5;
+          [CA23138 *Port City Territories in Action: A Collaborative Laboratory for Inclusive Energy Transition* (PACT)](https://www.cost.eu/actions/CA23138/), WG1 and WG3;
+          [CA24170 *Building Resilient Rural Communities through Synergy of Traditional Knowledge and Technological Innovation* (SMART-RURAL)](https://www.cost.eu/actions/CA24170/), WG2 and WG3.
       - label: Stra.Tech.Man Lab, Democritus University of Thrace
         details: >
           Coordinator of the research team (October 2016–December 2024). Research: 102
@@ -280,6 +286,12 @@ cv:
           *World*.
 
     Certificates:
+      - name: COST Association — Independent External Expert
+        date: 2026-11-13
+        issuer: COST (European Cooperation in Science and Technology)
+        icon: fa-solid fa-id-card
+        summary: Appointed for the remote evaluation of COST Action proposals, Open Call OC-2026-1.
+
       - name: European Commission — Registered Independent Expert
         date: 2026-10-18
         issuer: European Commission (Funding & Tenders Portal)
