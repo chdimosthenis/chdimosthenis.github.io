@@ -50,6 +50,9 @@ cv:
         location: Thessaloniki, Greece
         start_date: 2025
         end_date: 2025
+        summary: >
+          Student evaluation (4 of 74 questionnaires returned): overall instructor
+          performance 4.8 out of 5, against a department mean of 4.3.
         highlights:
           - "ΔΕ5020 — Elements of Business Organization and Management (Fall 2025)."
 
@@ -199,6 +202,18 @@ cv:
         details: 2023–2024.
 
     Awards:
+      - title: Full open-access fee waivers — MDPI (2024–2025)
+        date: 2025-04-23
+        awarder: MDPI
+        summary: >
+          Six waivers after evaluation of the research proposal and final draft, 13,400 CHF in total:
+          *Smart Cities* ([2025](https://chdimosthenis.github.io/assets/pdf/works/full-waiver-odc091e0db.pdf));
+          *Energies* ([2025](https://chdimosthenis.github.io/assets/pdf/works/full-waiver-odd4c9a336.pdf),
+          [2025](https://chdimosthenis.github.io/assets/pdf/works/full-waiver-odf90cfd8d.pdf));
+          *Sustainability* ([2025](https://chdimosthenis.github.io/assets/pdf/works/full-waiver-od78ce0128.pdf),
+          [2024](https://chdimosthenis.github.io/assets/pdf/works/mdpi-sustainability-apc-waiver.pdf));
+          *Societies* ([2024](https://chdimosthenis.github.io/assets/pdf/works/full-waiver-odffc840f6.pdf)).
+
       - title: Doctoral Dissertation — Unanimously Excellent (10/10)
         date: 2024-12-12
         awarder: Seven-Member Examination Committee, Democritus University of Thrace
