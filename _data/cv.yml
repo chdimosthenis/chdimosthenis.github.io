@@ -310,6 +310,14 @@ cv:
         icon: fa-solid fa-id-card
         summary: Expert ID EX2026D1557706, for the evaluation of proposals and the monitoring of projects under *Horizon Europe* and other EU programs.
 
+      - name: Faculty Professional Development Certificate — Teaching and Learning Theory and Practice
+        date: 2026-06-03
+        issuer: University of Nicosia, Faculty Training and Development Unit
+        icon: fa-solid fa-chalkboard-user
+        summary: >
+          12-week, 36-hour seminar, including online and adult education, assessment methods and
+          artificial intelligence in higher education. [Certificate](/assets/pdf/works/unic-faculty-professional-development-certificate-2026.pdf).
+
       - name: COST Association — Registered Expert (e-COST database)
         date: 2025-01-01
         issuer: COST (European Cooperation in Science and Technology)
