@@ -25,7 +25,7 @@ ninja.data = [{
           },
         },{id: "nav-research-themes",
           title: "research themes",
-          description: "A verification ledger mapping the full 52-work portfolio (50 published, 2 forthcoming) onto 10 controlled research domains, with the per-venue AJG / ABDC / Scopus / WoS / FNEGE / EconLit indexing for each work.",
+          description: "A verification ledger mapping the full 53-work portfolio (50 published, 3 forthcoming) onto 10 controlled research domains, with the per-venue AJG / ABDC / Scopus / WoS / FNEGE / EconLit indexing for each work.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/themes/";
@@ -202,6 +202,9 @@ ninja.data = [{
           description: "",
           section: "News",},{id: "news-appointed-independent-external-expert-of-the-cost-association-for-the-evaluation-of-cost-action-proposals-open-call-oc-2026-1-and-admitted-as-a-working-group-member-to-three-cost-actions-embrace-sustainability-reporting-and-assurance-in-accounting-education-pact-port-cities-and-the-inclusive-energy-transition-and-smart-rural-resilient-rural-communities",
           title: 'Appointed Independent External Expert of the COST Association for the evaluation of COST...',
+          description: "",
+          section: "News",},{id: "news-new-paper-accepted-at-frontiers-in-political-science-the-not-yet-war-warnings-of-world-war-iii-that-cannot-lose-forthcoming",
+          title: 'New paper accepted at Frontiers in Political Science: “The Not-Yet War: Warnings of...',
           description: "",
           section: "News",},{
         id: 'social-cv',
