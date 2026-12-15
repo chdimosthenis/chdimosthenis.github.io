@@ -48,8 +48,8 @@ _Journal of Innovation Management_ and the
 _WMU Journal of Maritime Affairs_. I serve as Associate
 Editor for the International Studies section of _Frontiers in Political
 Science_ and as a member of the International Editorial Board of _Mercados y
-Negocios_, and I have led a special issue of _Discover Global Society_ as
-Leading Guest Editor.
+Negocios_ and of the Early Career Editorial Board of _Systems_, and I have led
+a special issue of _Discover Global Society_ as Leading Guest Editor.
 
 I teach at MBA and undergraduate level in **Corporate Strategy, Strategy and
 Business Policy, Globalization and International Business, Entrepreneurship
