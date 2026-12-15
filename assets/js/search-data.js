@@ -209,6 +209,9 @@ ninja.data = [{
           section: "News",},{id: "news-joined-the-early-career-editorial-board-of-systems-mdpi",
           title: 'Joined the Early Career Editorial Board of Systems (MDPI).',
           description: "",
+          section: "News",},{id: "news-new-paper-published-online-in-wmu-journal-of-maritime-affairs-archetypes-for-evaluating-sustainability-in-container-shipping-ecosystems-doi-10-1007-s13437-026-00444-6",
+          title: 'New paper published online in WMU Journal of Maritime Affairs: “Archetypes for Evaluating...',
+          description: "",
           section: "News",},{
         id: 'social-cv',
         title: 'CV',
