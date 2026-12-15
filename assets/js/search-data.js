@@ -206,6 +206,9 @@ ninja.data = [{
           section: "News",},{id: "news-new-paper-accepted-at-frontiers-in-political-science-the-not-yet-war-warnings-of-world-war-iii-that-cannot-lose-forthcoming",
           title: 'New paper accepted at Frontiers in Political Science: “The Not-Yet War: Warnings of...',
           description: "",
+          section: "News",},{id: "news-joined-the-early-career-editorial-board-of-systems-mdpi",
+          title: 'Joined the Early Career Editorial Board of Systems (MDPI).',
+          description: "",
           section: "News",},{
         id: 'social-cv',
         title: 'CV',
