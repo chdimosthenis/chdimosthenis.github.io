@@ -18,7 +18,7 @@ ninja.data = [{
           },
         },{id: "nav-citations",
           title: "citations",
-          description: "External citations to published research, with the citing venue&#39;s AJG / ABDC / FNEGE / Scopus / WoS indexing where applicable. Cumulative external citations: 554 (all years, as of 21 December 2026).",
+          description: "External citations to published research, with the citing venue&#39;s AJG / ABDC / FNEGE / Scopus / WoS indexing where applicable. Cumulative external citations: 595 (all years, as of 21 December 2026).",
           section: "Navigation",
           handler: () => {
             window.location.href = "/citations/";
@@ -209,8 +209,8 @@ ninja.data = [{
           section: "News",},{id: "news-new-paper-published-online-in-wmu-journal-of-maritime-affairs-archetypes-for-evaluating-sustainability-in-container-shipping-ecosystems-doi-10-1007-s13437-026-00444-6",
           title: 'New paper published online in WMU Journal of Maritime Affairs: “Archetypes for Evaluating...',
           description: "",
-          section: "News",},{id: "news-citation-milestone-554-cumulative-external-citations-across-the-portfolio-with-an-external-h-index-of-13-and-a-mean-web-of-science-impact-factor-of-citing-sources-of-3-4-self-citations-excluded-full-point-in-time-record-on-the-citations-page",
-          title: 'Citation milestone — 554 cumulative external citations across the portfolio, with an external...',
+          section: "News",},{id: "news-citation-milestone-595-cumulative-external-citations-across-the-portfolio-with-an-external-h-index-of-14-and-a-mean-web-of-science-impact-factor-of-citing-sources-of-3-4-self-citations-excluded-full-point-in-time-record-on-the-citations-page",
+          title: 'Citation milestone — 595 cumulative external citations across the portfolio, with an external...',
           description: "",
           section: "News",},{
         id: 'social-cv',
