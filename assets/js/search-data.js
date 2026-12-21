@@ -18,7 +18,7 @@ ninja.data = [{
           },
         },{id: "nav-citations",
           title: "citations",
-          description: "External citations to published research, with the citing venue&#39;s AJG / ABDC / FNEGE / Scopus / WoS indexing where applicable. Cumulative external citations: 520 (all years, as of 10 July 2026).",
+          description: "External citations to published research, with the citing venue&#39;s AJG / ABDC / FNEGE / Scopus / WoS indexing where applicable. Cumulative external citations: 593 (all years, as of 21 December 2026).",
           section: "Navigation",
           handler: () => {
             window.location.href = "/citations/";
@@ -143,9 +143,6 @@ ninja.data = [{
           section: "News",},{id: "news-new-co-authored-conference-contribution-with-ch-vlados-and-g-gkodosidis-we-submitted-the-abstract-evolutionary-political-economy-the-stra-tech-man-approach-and-the-competitiveness-web-in-the-contemporary-phase-of-transition-towards-the-new-globalization-to-the-5th-panhellenic-conference-on-international-political-economy-tectonic-shifts-in-international-political-economy-contemporary-theories-interpretations-and-challenges-athens-8-10-october-2026",
           title: 'New co-authored conference contribution with Ch. Vlados and G. Gkodosidis: we submitted the...',
           description: "",
-          section: "News",},{id: "news-citation-milestone-520-cumulative-external-citations-across-the-portfolio-with-an-external-h-index-of-11-and-a-mean-web-of-science-impact-factor-of-citing-sources-of-3-2-self-citations-excluded-full-point-in-time-record-on-the-citations-page",
-          title: 'Citation milestone — 520 cumulative external citations across the portfolio, with an external...',
-          description: "",
           section: "News",},{id: "news-now-out-in-the-international-journal-of-global-environmental-issues-inderscience-why-the-cptpp-could-be-an-impetus-for-the-new-globalisation-with-ch-vlados-in-the-special-issue-on-the-tpp-cptpp-and-global-trade-vol-24-no-4-pp-332-356-scopus-q4-read-it",
           title: 'Now out in the International Journal of Global Environmental Issues (Inderscience): Why the...',
           description: "",
@@ -211,6 +208,9 @@ ninja.data = [{
           description: "",
           section: "News",},{id: "news-new-paper-published-online-in-wmu-journal-of-maritime-affairs-archetypes-for-evaluating-sustainability-in-container-shipping-ecosystems-doi-10-1007-s13437-026-00444-6",
           title: 'New paper published online in WMU Journal of Maritime Affairs: “Archetypes for Evaluating...',
+          description: "",
+          section: "News",},{id: "news-citation-milestone-593-cumulative-external-citations-across-the-portfolio-with-an-external-h-index-of-12-and-a-mean-web-of-science-impact-factor-of-citing-sources-of-3-3-self-citations-excluded-full-point-in-time-record-on-the-citations-page",
+          title: 'Citation milestone — 593 cumulative external citations across the portfolio, with an external...',
           description: "",
           section: "News",},{
         id: 'social-cv',
