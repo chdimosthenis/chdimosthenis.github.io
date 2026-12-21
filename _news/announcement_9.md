@@ -5,7 +5,7 @@ inline: true
 related_posts: false
 ---
 
-Citation milestone — **593 cumulative external citations** across the
+Citation milestone — **553 cumulative external citations** across the
 portfolio, with an external _h_-index of **12** and a mean Web of Science
-Impact Factor of citing sources of **3.3** (self-citations excluded). Full
+Impact Factor of citing sources of **3.4** (self-citations excluded). Full
 point-in-time record on the [citations page](/citations/).
