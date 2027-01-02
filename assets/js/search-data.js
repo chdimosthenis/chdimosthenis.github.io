@@ -11,7 +11,7 @@ ninja.data = [{
     },
   },{id: "nav-publications",
           title: "publications",
-          description: "Peer-reviewed journal articles, chapters in edited volumes, and selected conference proceedings. AJG / ABDC / Scopus / WoS rankings shown where applicable. Last updated December 2026.",
+          description: "Peer-reviewed journal articles, chapters in edited volumes, and selected conference proceedings. AJG / ABDC / Scopus / WoS rankings shown where applicable. Last updated January 2027.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/publications/";
@@ -32,7 +32,7 @@ ninja.data = [{
           },
         },{id: "nav-cv",
           title: "cv",
-          description: "Updated December 2026. The PDF version is the authoritative record; the page below summarises the same content in HTML.",
+          description: "Updated January 2027. The PDF version is the authoritative record; the page below summarises the same content in HTML.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
